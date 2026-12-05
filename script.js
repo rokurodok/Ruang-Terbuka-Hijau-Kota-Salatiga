@@ -1,8 +1,3 @@
-// =========================================
-// SCRIPT.JS - JAVASCRIPT DASAR UNTUK PEMULA
-// =========================================
-
-// 1. Tombol menu navigasi untuk layar HP
 const tombolMenu = document.getElementById('btnMobileMenu');
 const menuNavigasi = document.getElementById('navMenu');
 
@@ -10,7 +5,6 @@ tombolMenu.addEventListener('click', function () {
   menuNavigasi.classList.toggle('open');
 });
 
-// 2. Fitur preview foto saat user memilih file gambar dari komputer/HP
 const semuaInputFoto = document.querySelectorAll('.upload-input');
 
 for (let i = 0; i < semuaInputFoto.length; i++) {
@@ -21,13 +15,11 @@ for (let i = 0; i < semuaInputFoto.length; i++) {
     const kotakFoto = event.target.closest('.foto-slot');
     const elemenImg = kotakFoto.querySelector('.foto-preview');
 
-    // Menampilkan gambar yang dipilih user ke dalam tag <img>
     elemenImg.src = URL.createObjectURL(fileGambar);
     kotakFoto.classList.add('has-image');
   });
 }
 
-// 3. Membuat grafik sederhana menggunakan library Chart.js
 const kanvasGrafik = document.getElementById('grafikRTH').getContext('2d');
 
 new Chart(kanvasGrafik, {
