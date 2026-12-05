@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keterbatasan RTH Kota Salatiga - Tugas Kuliah</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-wrapper">
+      <a href="#ringkasan" class="brand">🌳 RTH Salatiga</a>
+      <nav class="nav-links" id="navMenu">
+        <a href="#regulasi">Regulasi</a>
+        <a href="#data-tren">Data 2021–2026</a>
+        <a href="#analisis">Sebab &amp; Solusi</a>
+        <a href="#lokasi">Contoh RTH</a>
+        <a href="#studi-kasus">Kasus Benoyo</a>
+      </nav>
+      <button type="button" id="btnMobileMenu" class="btn-menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+
+
+    <section id="ringkasan" class="section">
+      <div class="hero-box">
+        <img src="assets/hero-salatiga.jpeg" alt="Taman Kota Salatiga" class="hero-img">
+        <div class="hero-text">
+          <h1>Keterbatasan Ruang Terbuka Hijau (RTH) di Kota Salatiga</h1>
+          <p>
+            Kajian kesenjangan capaian RTH Kota Salatiga terhadap aturan UU No. 26 Tahun 2007 (minimal 30%),
+            alih fungsi lahan pertanian, defisit daya dukung lahan, serta kasus Mata Air Benoyo 2026.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <div class="card-label">Capaian RTH 2026</div>
+          <div class="card-value">±17,00%</div>
+          <p class="card-desc">Luas tercatat <strong>963,39 Ha</strong> (Target wajib: 30%).</p>
+        </div>
+        <div class="card">
+          <div class="card-label">Defisit Daya Dukung</div>
+          <div class="card-value text-danger">-27.628 Ha</div>
+          <p class="card-desc">Tersedia <strong>18.623 Ha</strong> vs kebutuhan <strong>46.251 Ha</strong> (DDDTLH 2021).</p>
+        </div>
+        <div class="card">
+          <div class="card-label">Alih Fungsi Sawah</div>
+          <div class="card-value">-116 Ha</div>
+          <p class="card-desc">Turun pada 2019–2023 (rata-rata <strong>20–30 Ha/tahun</strong>).</p>
+        </div>
+        <div class="card">
+          <div class="card-label">Luas Wilayah Kota</div>
+          <div class="card-value">54,98 km²</div>
+          <p class="card-desc">4 kecamatan, 6 kelurahan (atau 56,67 km² versi pernyataan pejabat).</p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section id="regulasi" class="section">
+      <h2>1. Definisi, Regulasi, Fungsi &amp; Tipologi RTH</h2>
+
+      <div class="card info-highlight">
+        <strong>Definisi RTH Menurut Hukum:</strong> "Area memanjang/jalur dan/atau mengelompok yang penggunaannya lebih bersifat terbuka, tempat tumbuh tanaman, baik yang tumbuh secara alamiah maupun yang sengaja ditanam, dengan mempertimbangkan aspek fungsi ekologis, resapan air, ekonomi, sosial budaya, estetika dan penanggulangan bencana."
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Regulasi Nasional &amp; Daerah</h3>
+          <ul class="simple-list">
+            <li><strong>UU No. 26 Tahun 2007:</strong> Mewajibkan RTH minimal 30% dari luas wilayah kota (20% RTH publik dan 10% RTH privat).</li>
+            <li><strong>PP No. 21 Tahun 2021:</strong> Pasal 21 &amp; 22 ayat (2) memberi mandat pengaturan RTH kepada Menteri ATR/BPN.</li>
+            <li><strong>Permen ATR/BPN No. 14 Tahun 2022:</strong> Mengatur tipologi, standar luasan, serta pemenuhan melalui RTNH dan Ruang Terbuka Biru (RTB).</li>
+            <li><strong>Perda Kota Salatiga No. 3 Tahun 2023:</strong> Mengatur RTRW Kota Salatiga 2023–2043 sebagai landasan Renja DLH 2026.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>5 Fungsi RTH untuk Kota Salatiga</h3>
+          <ul class="simple-list">
+            <li><strong>Fungsi Ekologis:</strong> Resapan air hujan, menjaga Mata Air Benoyo, penyerap karbon, dan pengatur suhu mikro.</li>
+            <li><strong>Fungsi Hidrologis &amp; Bencana:</strong> Mencegah banjir dan menahan defisit daya dukung lahan.</li>
+            <li><strong>Fungsi Sosial &amp; Estetika:</strong> Ruang interaksi, rekreasi, olahraga (Alun-Alun Pancasila, Selasar Kartini).</li>
+            <li><strong>Fungsi Ekonomi:</strong> Mendukung ekonomi kreatif ruang publik dan urban farming warga.</li>
+            <li><strong>Fungsi Mitigasi Iklim:</strong> Mengurangi emisi Gas Rumah Kaca (GRK) yang dipantau dalam RKPD 2026.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card table-wrap">
+        <h3>Perbedaan RTH Publik &amp; RTH Privat</h3>
+        <table>
+          <thead>
+            <tr><th>Kategori</th><th>Pengelola</th><th>Akses</th><th>Contoh</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>RTH Publik (Min. 20%)</strong></td><td>Pemda dan/atau masyarakat</td><td>Kepentingan umum</td><td>Taman kota, jalur hijau, pemakaman, hutan kota</td></tr>
+            <tr><td><strong>RTH Privat (Min. 10%)</strong></td><td>Institusi tertentu / perseorangan</td><td>Terbatas</td><td>Taman pekarangan, taman atap gedung</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card table-wrap">
+        <h3>Tipologi RTH (Permen ATR/BPN No. 14/2022)</h3>
+        <table>
+          <thead>
+            <tr><th>Tipologi</th><th>Luas Minimal</th><th>Radius Pelayanan</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Rimba / Hutan Kota</td><td>100.000 m² (10 Ha)</td><td>5.000 m</td></tr>
+            <tr><td>Taman Kota</td><td>50.000 m² (5 Ha)</td><td>5.000 m</td></tr>
+            <tr><td>Taman Kecamatan</td><td>15.000 m² (1,5 Ha)</td><td>2.500 m</td></tr>
+            <tr><td>Taman Kelurahan</td><td>5.000 m² (0,5 Ha)</td><td>1.000 m</td></tr>
+            <tr><td>Taman RW</td><td>1.000 m²</td><td>300 m</td></tr>
+            <tr><td>Taman RT</td><td>250 m²</td><td>100 m</td></tr>
+            <tr><td>Pemakaman &amp; Jalur Hijau</td><td>Menyesuaikan</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section id="data-tren" class="section">
+      <h2>2. Grafik Ketersediaan RTH Kota Salatiga (2021–2026)</h2>
+
+      <div class="card">
+        <h3>Grafik Persentase RTH vs Target Wajib 30%</h3>
+        <p class="text-muted">Sumber: Rancangan Akhir RKPD 2027 (2021–2025) &amp; Dokumen Resmi DLH Salatiga (2026)</p>
+        <div class="chart-box">
+          <canvas id="grafikRTH"></canvas>
+        </div>
+      </div>
+
+      <div class="card table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tahun</th>
+              <th>Luas RTH (Ha)</th>
+              <th>Persentase (%)</th>
+              <th>Selisih dari Target 30%</th>
+              <th>Sumber Resmi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>2021</strong></td><td>824,77 ha</td><td>15,00%</td><td class="text-danger">-15,00%</td><td>Rancangan Akhir RKPD 2027</td></tr>
+            <tr><td><strong>2022</strong></td><td>896,81 ha</td><td>16,31%</td><td class="text-danger">-13,69%</td><td>Rancangan Akhir RKPD 2027</td></tr>
+            <tr><td><strong>2023</strong></td><td>928,60 ha</td><td>16,89%</td><td class="text-danger">-13,11%</td><td>Rancangan Akhir RKPD 2027</td></tr>
+            <tr><td><strong>2024</strong></td><td>935,29 ha</td><td>17,01%</td><td class="text-danger">-12,99%</td><td>Rancangan Akhir RKPD 2027</td></tr>
+            <tr><td><strong>2025</strong></td><td>957,08 ha</td><td>17,41%</td><td class="text-danger">-12,59%</td><td>Rancangan Akhir RKPD 2027</td></tr>
+            <tr class="row-highlight"><td><strong>2026</strong></td><td><strong>963,39 ha</strong></td><td><strong>± 17,00%</strong></td><td class="text-danger"><strong>-13,00%</strong></td><td>Dokumen Resmi DLH Salatiga</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+
+
+
+    <section id="analisis" class="section">
+      <h2>3. Sebab, Akibat &amp; Solusi Keterbatasan RTH</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Sebab (6 Faktor Penyebab)</h3>
+          <ol class="simple-list">
+            <li><strong>Keterbatasan Fisik Wilayah:</strong> Luas kota hanya 54,98 km² (salah satu kota terkecil di Jawa Tengah).</li>
+            <li><strong>Alih Fungsi Lahan Pertanian:</strong> Sawah menyusut dari 631 Ha (2020) → 627 Ha (2021–2022) → 515 Ha (2023–2024), turun 116 Ha menjadi perumahan &amp; usaha.</li>
+            <li><strong>Harga Lahan Tinggi:</strong> Pembebasan 8 bidang tanah di Benoyo membutuhkan APBD Rp2,7 miliar.</li>
+            <li><strong>Pertumbuhan Penduduk:</strong> Kebutuhan lahan permukiman 2025–2045 terus meningkat.</li>
+            <li><strong>Rendahnya Kesadaran RTH:</strong> Tercatat dalam Studi Potensi Penghijauan Bappeda 2023.</li>
+            <li><strong>Ketidaktaatan RTRW:</strong> Ketaatan awal 16% (2017) ke target 53% (2022), namun RKPD 2025 mencatat belum mencapai target.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3>Akibat (7 Dampak Nyata)</h3>
+          <ol class="simple-list">
+            <li><strong>Risiko Banjir Meningkat:</strong> Daerah resapan air semakin berkurang.</li>
+            <li><strong>Ancaman Sumber Mata Air:</strong> Kawasan Benoyo berpotensi berhenti mengalir jika terus dibangun.</li>
+            <li><strong>Berkurangnya Ruang Sosial:</strong> Menurunnya ruang publik untuk interaksi &amp; olahraga warga.</li>
+            <li><strong>Kenaikan Emisi GRK:</strong> Penurunan penyerap karbon dan kualitas udara perkotaan.</li>
+            <li><strong>Defisit Daya Dukung Lahan:</strong> Defisit struktural hingga 2042 (tersedia 18.623 Ha vs kebutuhan 46.251 Ha).</li>
+            <li><strong>Tekanan IKLH:</strong> IKLH 2023 sebesar 58,37 dengan target 2024 sebesar 56,40.</li>
+            <li><strong>Target Mandatori Gagal Tercapai:</strong> Capaian ±17% masih di bawah target wajib 30%.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Solusi yang Ditempuh Pemerintah</h3>
+        <ol class="simple-list">
+          <li><strong>Solusi Konvensional:</strong> Pembebasan lahan strategis (seperti Benoyo), pemanfaatan lahan pemda tidak produktif, penambahan vegetasi (DLH 2026), perlindungan lahan pertanian LP2B 279,32 Ha + LCP2B 133,31 Ha, serta revitalisasi Alun-Alun Pancasila &amp; Taman Sidomukti (2020).</li>
+          <li><strong>Solusi Inovatif / Non-Konvensional:</strong> Program Rabo Pon (PKK), Urban Farming Hidroponik (CSR), Gerakan Satu Murid Dua Pohon Cabai, Program Padi Kering, Gerakan Nasional GALANG RTHB, dan konservasi mata air (target 2025: 35%, realisasi TW II: 10%).</li>
+          <li><strong>Solusi Regulasi &amp; Perencanaan:</strong> Perda RTRW No. 3/2023 (hingga 2043), RPJMD 2025–2029, pengendalian pembangunan via RDTR, serta SK Wali Kota pelarangan alih fungsi sawah.</li>
+        </ol>
+      </div>
+    </section>
+
+
+    
+
+
+    <section id="lokasi" class="section">
+      <h2>4. Contoh Tempat yang Dapat Disebut RTH di Salatiga</h2>
+      <p class="text-muted">Setiap kartu di bawah ini merupakan contoh lokasi RTH di Kota Salatiga beserta ruang foto yang dapat Anda unggah sendiri.</p>
+
+      <div class="grid-3">
+
+        <div class="card">
+          <div class="foto-slot has-image">
+            <img src="assets/pancasilasalatiga.jpeg" alt="Foto Alun-Alun Pancasila" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Taman Kota</span>
+          <h3>Alun-Alun Pancasila</h3>
+          <p class="card-desc">Pusat Kota Salatiga. Ikon RTH untuk upacara, olahraga, dan rekreasi (diresmikan 16 Jan 2020). Pengelola: DLH Salatiga.</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot has-image">
+            <img src="assets/selasarkartinisalatiga.jpeg" alt="Foto Selasar Kartini" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Jalur Hijau</span>
+          <h3>Selasar Kartini</h3>
+          <p class="card-desc">Jl. Kartini, Sidorejo (depan SMAN 3). RTH ramah pedestrian dekat Alun-Alun Pancasila. Pengelola: DLH Salatiga.</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot">
+            <img src="" alt="Foto Taman Sidomukti" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Taman Kota</span>
+          <h3>Taman Sidomukti</h3>
+          <p class="card-desc">Kota Salatiga. Diresmikan bersamaan dengan revitalisasi Alun-Alun Pancasila pada 16 Jan 2020. Pengelola: DLH Salatiga.</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot">
+            <img src="" alt="Foto TWSS" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Taman Publik</span>
+          <h3>Taman Wisata Sejarah Salatiga</h3>
+          <p class="card-desc">Kota Salatiga. Ruang terbuka publik bertema sejarah kota (Sumber: Diskominfo Salatiga).</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot">
+            <img src="" alt="Foto Mata Air Benoyo" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Resapan Air</span>
+          <h3>Kawasan RTH Mata Air Benoyo</h3>
+          <p class="card-desc">Kawasan Mata Air Benoyo. 8 bidang tanah dibebaskan Maret 2026 untuk RTH resapan air. Pengelola: Pemkot / Dinas PKP.</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot has-image">
+            <img src="assets/tamansarisalatiga.jpeg" alt="Foto Taman Tingkir" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Taman Kota</span>
+          <h3>Taman Tingkir</h3>
+          <p class="card-desc">Jl. Tritis Sari No. 17, Sidorejo Kidul, Kec. Tingkir. Taman kota seluas ±11.000 m² untuk rekreasi dan olahraga warga. Pengelola: DLH / Pemkot Salatiga.</p>
+        </div>
+
+        <div class="card">
+          <div class="foto-slot">
+            <img src="" alt="Foto Taman Kota Salatiga" class="foto-preview">
+          </div>
+          <span class="tag">Contoh RTH • Taman Kota</span>
+          <h3>Taman Kota Salatiga (Bendosari)</h3>
+          <p class="card-desc">Bendosari, Kel. Kumpulrejo, Kec. Argomulyo (Jl. Lingkar Selatan). Taman kota seluas ±9 Ha dengan pepohonan rindang dan area bermain anak. Pengelola: DLH / Disbudpar Salatiga.</p>
+        </div>
+      </div>
+
+      <div class="card info-highlight">
+        <h3>Program Inovasi RTH Berbasis Rumah Tangga</h3>
+        <p class="text-muted">Bukan RTH dalam definisi regulasi konvensional, namun didorong Pemkot Salatiga karena lahan kota yang padat.</p>
+        <div class="grid-4">
+          <div class="inovasi-card">
+            <div class="foto-slot">
+              <img src="" alt="Foto Hidroponik" class="foto-preview">
+            </div>
+            <h4>Urban Farming Hidroponik</h4>
+            <p class="card-desc">Pertanian perkotaan berbasis warga dengan dukungan CSR perusahaan.</p>
+          </div>
+
+          <div class="inovasi-card">
+            <div class="foto-slot">
+              <img src="" alt="Foto Rabo Pon" class="foto-preview">
+            </div>
+            <h4>Program Rabo Pon</h4>
+            <p class="card-desc">Gerakan PKK menanam pohon setiap hari Rabu Pon.</p>
+          </div>
+
+          <div class="inovasi-card">
+            <div class="foto-slot">
+              <img src="" alt="Foto Pohon Cabai" class="foto-preview">
+            </div>
+            <h4>Satu Murid Dua Pohon Cabai</h4>
+            <p class="card-desc">Edukasi penghijauan sekolah sekaligus membantu pengendalian inflasi.</p>
+          </div>
+
+          <div class="inovasi-card">
+            <div class="foto-slot">
+              <img src="" alt="Foto Padi Kering" class="foto-preview">
+            </div>
+            <h4>Program Padi Kering</h4>
+            <p class="card-desc">Padi dalam pot di rumah warga; estimasi hasil 50 ton/panen dari 50.000 rumah.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <section id="studi-kasus" class="section">
+      <h2>5. Studi Kasus Nyata: Pembebasan Lahan Mata Air Benoyo (2026)</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Identitas &amp; Kronologi Kasus</h3>
+          <ul class="simple-list">
+            <li><strong>Tanggal Kunci:</strong> 4 Maret 2026 (penyerahan ganti rugi simbolis di Ruang Plumpungan Setda Lt. 4).</li>
+            <li><strong>Nilai Ganti Rugi:</strong> Rp2.739.253.000 (±Rp2,7 miliar) dari APBD Kota Salatiga.</li>
+            <li><strong>Objek:</strong> 8 bidang tanah &amp; bangunan warga di zona resapan Mata Air Benoyo.</li>
+            <li><strong>Kronologi:</strong> Perencanaan dimulai tahun 2024 → Penilaian independen (2024–Maret 2026) → Pembayaran ganti rugi 4 Maret 2026.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Pernyataan Resmi Pejabat</h3>
+          <blockquote class="quote-box">
+            "Saat ini luas RTH di Kota Salatiga masih berada di bawah standar minimal yang ditetapkan, yakni 30 persen dari luas wilayah kota."
+            <cite>— dr. Robby Hernawan, Sp.OG. (Wali Kota Salatiga)</cite>
+          </blockquote>
+          <blockquote class="quote-box quote-warn">
+            "Capaian ruang terbuka hijau di Salatiga, baik publik maupun privat, saat ini masih berada di bawah angka 20 persen."
+            <cite>— Susanto Adi Wibowo (Kepala Dinas PKP)</cite>
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="card table-wrap">
+        <h3>Batas Klaim &amp; Status Verifikasi</h3>
+        <table>
+          <thead>
+            <tr><th>Klaim</th><th>Status Verifikasi</th><th>Catatan Sumber</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Penyerahan ganti rugi simbolis 4 Maret 2026</td><td><span class="badge-ok">Dikonfirmasi</span></td><td>Situs resmi salatiga.go.id &amp; 3 media</td></tr>
+            <tr><td>Nilai total Rp2,739 miliar</td><td><span class="badge-ok">Dikonfirmasi</span></td><td>Disway Jateng &amp; pernyataan pejabat</td></tr>
+            <tr><td>8 bidang tanah &amp; bangunan warga</td><td><span class="badge-ok">Dikonfirmasi</span></td><td>Konsisten di semua sumber</td></tr>
+            <tr><td>Lokasi di kawasan resapan Mata Air Benoyo</td><td><span class="badge-ok">Dikonfirmasi</span></td><td>Pernyataan resmi Wali Kota</td></tr>
+            <tr><td>Perencanaan sejak 2024</td><td><span class="badge-ok">Dikonfirmasi</span></td><td>Melibatkan tim penilai independen</td></tr>
+            <tr><td>Pembangunan RTH telah selesai di lahan tersebut</td><td><span class="badge-warn">Belum Terverifikasi</span></td><td>Baru pembebasan lahan yang terkonfirmasi</td></tr>
+            <tr><td>Kontribusi kasus terhadap % RTH kota</td><td><span class="badge-warn">Tidak Dapat Dihitung</span></td><td>Luas 8 bidang tidak disebutkan dalam Ha</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
